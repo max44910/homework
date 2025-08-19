@@ -1,0 +1,17 @@
+def word_power(word, n):
+    """
+    Function to calculate the n-power of a given word.
+    :param word: The word to be repeated.
+    :param n: The number of times to repeat the word.
+    :return: The concatenated result.
+    """
+    if n < 0:
+        return "Error: n must be a non-negative integer."
+    return word * n
+
+
+word = input("Enter a word: ")
+n = int(input("Enter the power (n): "))
+
+result = word_power(word, n)
+print(f"The {n}-power of the word '{word}' is: {result}")
